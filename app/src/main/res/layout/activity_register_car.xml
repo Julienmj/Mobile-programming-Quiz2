@@ -1,0 +1,181 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#FFE4E1"
+    tools:context=".RegisterCarActivity">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Register Your Car"
+            android:textSize="24sp"
+            android:textStyle="bold"
+            android:textColor="#FF1493"
+            android:gravity="center"
+            android:layout_marginBottom="30dp" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Plate Number:"
+            android:textSize="18sp"
+            android:textColor="#8B008B"
+            android:layout_marginBottom="10dp" />
+
+        <EditText
+            android:id="@+id/editTextPlateNumber"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Enter plate number"
+            android:background="#FFFFFF"
+            android:padding="12dp"
+            android:textColor="#000000"
+            android:textColorHint="#808080"
+            android:layout_marginBottom="30dp" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Select Color:"
+            android:textSize="18sp"
+            android:textColor="#FF4500"
+            android:layout_marginBottom="15dp" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:background="#FFE4B5"
+            android:padding="15dp"
+            android:layout_marginBottom="30dp">
+
+            <CheckBox
+                android:id="@+id/checkBoxRed"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Red"
+                android:textColor="#FF0000"
+                android:textSize="16sp"
+                android:layout_marginBottom="8dp" />
+
+            <CheckBox
+                android:id="@+id/checkBoxBlue"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Blue"
+                android:textColor="#0000FF"
+                android:textSize="16sp"
+                android:layout_marginBottom="8dp" />
+
+            <CheckBox
+                android:id="@+id/checkBoxGreen"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Green"
+                android:textColor="#008000"
+                android:textSize="16sp"
+                android:layout_marginBottom="8dp" />
+
+            <CheckBox
+                android:id="@+id/checkBoxBlack"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Black"
+                android:textColor="#000000"
+                android:textSize="16sp"
+                android:layout_marginBottom="8dp" />
+
+            <CheckBox
+                android:id="@+id/checkBoxWhite"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="White"
+                android:textColor="#808080"
+                android:textSize="16sp" />
+
+        </LinearLayout>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Select Brand:"
+            android:textSize="18sp"
+            android:textColor="#4B0082"
+            android:layout_marginBottom="15dp" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:background="#E6E6FA"
+            android:padding="15dp"
+            android:layout_marginBottom="30dp">
+
+            <CheckBox
+                android:id="@+id/checkBoxToyota"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Toyota"
+                android:textColor="#FF6347"
+                android:textSize="16sp"
+                android:layout_marginBottom="8dp" />
+
+            <CheckBox
+                android:id="@+id/checkBoxHonda"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Honda"
+                android:textColor="#FF69B4"
+                android:textSize="16sp"
+                android:layout_marginBottom="8dp" />
+
+            <CheckBox
+                android:id="@+id/checkBoxFord"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Ford"
+                android:textColor="#1E90FF"
+                android:textSize="16sp"
+                android:layout_marginBottom="8dp" />
+
+            <CheckBox
+                android:id="@+id/checkBoxBMW"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="BMW"
+                android:textColor="#32CD32"
+                android:textSize="16sp"
+                android:layout_marginBottom="8dp" />
+
+            <CheckBox
+                android:id="@+id/checkBoxMercedes"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Mercedes"
+                android:textColor="#8A2BE2"
+                android:textSize="16sp" />
+
+        </LinearLayout>
+
+        <Button
+            android:id="@+id/buttonRegister"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Register Car"
+            android:textSize="18sp"
+            android:textColor="#FFFFFF"
+            android:background="#FF1493"
+            android:padding="15dp"
+            android:layout_marginTop="20dp" />
+
+    </LinearLayout>
+
+</ScrollView>
